@@ -1,0 +1,6 @@
+{
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "tensorrt": "10.16.1.11",
+  "system": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}
